@@ -3,6 +3,7 @@
 * Add version to the main page #42
 * Commonized the Header Control #43
 * Load Game is now revamp #28
+* New Game is now revamped #29
 
 ### 1/2/2019
 * High Score Revamp is complete #25
