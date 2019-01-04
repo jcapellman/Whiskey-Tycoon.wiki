@@ -1,3 +1,9 @@
+### 1/3/2019
+* Quit Game now confirms before exiting #33
+* Add version to the main page #42
+* Commonized the Header Control #43
+* Load Game is now revamp #28
+
 ### 1/2/2019
 * High Score Revamp is complete #25
 * High Score refresh on game ending is fixed #41
