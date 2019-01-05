@@ -2,6 +2,7 @@
 * Warehouse revamp #34
 * Release revamp #36
 * Warehouse Management revamp #35
+* Release Management Revamp #38
 
 ### 1/4/2019
 * Loan Management Revamp #39
