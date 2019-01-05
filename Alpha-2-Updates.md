@@ -1,7 +1,14 @@
+### 1/5/2019
+* Warehouse revamp #34
+* Release revamp #36
+* Warehouse Management revamp #35
+
 ### 1/4/2019
 * Loan Management Revamp #39
 * Main Game Page Revamp #30
 * Options Page Revamp #27
+* Auto-Save game functionality #32
+* Save Game revamp #31
 
 ### 1/3/2019
 * Quit Game now confirms before exiting #33
